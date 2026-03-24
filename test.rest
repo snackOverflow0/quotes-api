@@ -1,0 +1,28 @@
+### Create Quote
+POST http://localhost:3000/quotes
+Content-Type: application/json
+
+{
+  "text": "makataxtaxi ak",
+  "author": "Kimpit"
+}
+
+### Get All Quotes
+GET http://localhost:3000/quotes
+
+### Get Quote by ID
+GET http://localhost:3000/quotes/1
+
+### Update Quote
+PUT http://localhost:3000/quotes/1
+Content-Type: application/json
+
+{
+  "text": "heh"
+}
+
+### Delete Quote
+DELETE http://localhost:3000/quotes/1
+
+### Get Random Quote
+GET http://localhost:3000/quotes/random/quote
